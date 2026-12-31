@@ -1,0 +1,7 @@
+{
+  "appId": "com.nhipsong.pro",
+  "appName": "Nhịp Sống Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https" }
+}
